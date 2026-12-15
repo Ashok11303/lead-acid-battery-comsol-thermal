@@ -19,6 +19,7 @@ Temperature held constant at -10, 25 and 70 °C.
 - 25 °C and 70 °C end within about 6 mV of each other at 1800 s.
 
 ### Figure 3: Voltage vs time at different temperatures (isothermal)
+<img width="1003" height="621" alt="image" src="https://github.com/user-attachments/assets/80ba036f-fc04-4952-a702-80022bbef105" />
 
 ## Coupled electrochemical-heat transfer model
 
@@ -44,5 +45,10 @@ self-heating.
   heat to cold surroundings would warm up less.
 
 ### Figure 4: Temperature rise vs time at 5 A
+<img width="863" height="499" alt="image" src="https://github.com/user-attachments/assets/c643ea34-026c-46a4-9125-39ef453f639a" />
+
 ### Figure 5: Temperature distribution in the cell at 1800 s
+<img width="1079" height="423" alt="image" src="https://github.com/user-attachments/assets/236d771e-7b4d-44ab-b341-32ad65bb46ff" />
+
 ### Figure 6: Voltage vs time, coupled mode
+<img width="863" height="508" alt="image" src="https://github.com/user-attachments/assets/0bd9abdf-5f8b-425c-85f6-2753fa002714" />
