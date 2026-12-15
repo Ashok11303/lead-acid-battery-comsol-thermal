@@ -20,7 +20,6 @@ Temperature held constant at -10, 25 and 70 °C.
 
 ### Figure 3: Voltage vs time at different temperatures (isothermal)
 
-
 ## Coupled electrochemical-heat transfer model
 
 All outer surfaces are thermally insulated (adiabatic, no convection or radiation),
